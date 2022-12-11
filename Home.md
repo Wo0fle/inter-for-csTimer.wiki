@@ -1,6 +1,6 @@
 # How to Use
 
-> This is pretty simple, but I figured I would make a "tutorial" on how to use the extension since it isn't on any web stores.
+> This is pretty simple, but I figured I would make a tutorial on how to use the extension since it isn't on any web stores.
 
 1. Download [`inter_for_csTimer.zip`](https://github.com/Wo0fle/inter-for-csTimer/blob/main/inter_for_csTimer.zip) and extract the contents.
 2. Go to your extension manager page.
